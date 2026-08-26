@@ -25,7 +25,7 @@
 
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const revealTargets = document.querySelectorAll(
-    '.section-label, .section h2, .scene, .feature, .step-grid article, .register-grid article, .feedback-grid > *, .final-cta .container'
+    '.section-label, .section h2, .scene, .feature, .step-grid article, .register-grid article, .public-screen, .public-message, .feedback-grid > *, .final-cta .container'
   );
 
   if (!reduceMotion && 'IntersectionObserver' in window) {
